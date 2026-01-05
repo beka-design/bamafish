@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bama Fish House No. 2 | Fresh Fish Restaurant in Addis Ababa</title>
+    <meta name="description" content="Premium fish and seafood restaurant in Addis Ababa. Fresh fish combos, fair prices, perfect for sharing. Dine-in, takeaway, and no-contact delivery.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐟</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#home" class="logo">
+                    <span class="logo-icon">🐟</span>
+                    <span class="logo-text">Bama Fish House <span class="logo-number">No. 2</span></span>
+                </a>
+                
+                <button class="menu-toggle" aria-label="Toggle mobile menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <div class="nav-links">
+                    <a href="#home" class="nav-link active" data-translate="navHome">Home</a>
+                    <a href="#about" class="nav-link" data-translate="navAbout">About</a>
+                    <a href="#menu" class="nav-link" data-translate="navMenu">Menu</a>
+                    <a href="#reviews" class="nav-link" data-translate="navReviews">Reviews</a>
+                    <a href="#contact" class="nav-link" data-translate="navContact">Contact</a>
+                    
+                    <div class="language-selector">
+                        <button class="language-btn" aria-label="Select language">
+                            <span class="language-flag">🇬🇧</span>
+                            <span class="language-code" data-translate="langCode">EN</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="language-dropdown">
+                            <button class="language-option" data-lang="en">
+                                <span class="language-flag">🇬🇧</span>
+                                <span class="language-name">English</span>
+                            </button>
+                            <button class="language-option" data-lang="om">
+                                <span class="language-flag">🇪🇹</span>
+                                <span class="language-name">Afaan Oromo</span>
+                            </button>
+                            <button class="language-option" data-lang="am">
+                                <span class="language-flag">🇪🇹</span>
+                                <span class="language-name">Amharic</span>
+                            </button>
+                            <button class="language-option" data-lang="fr">
+                                <span class="language-flag">🇫🇷</span>
+                                <span class="language-name">French</span>
+                            </button>
+                            <button class="language-option" data-lang="zh">
+                                <span class="language-flag">🇨🇳</span>
+                                <span class="language-name">Chinese</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Video -->
+    <section id="home" class="hero">
+        <div class="video-overlay"></div>
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="assets/hero.mp4" type="video/mp4">
+            <!-- Fallback image if video doesn't load -->
+            <div class="video-fallback"></div>
+        </video>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge" data-translate="heroBadge">OPEN DAILY</div>
+                <h1 class="hero-title" data-translate="heroTitle">Bama Fish House <span class="hero-number">No. 2</span></h1>
+                <p class="hero-tagline" data-translate="heroTagline">Fresh Fish. Fair Price. Shared Moments.</p>
+                
+                <div class="hero-info">
+                    <div class="status-indicator">
+                        <span class="status-dot" id="statusDot"></span>
+                        <span class="status-text" id="statusText" data-translate="statusOpen">Open</span>
+                        <span data-translate="statusCloses"> · Closes 10 PM</span>
+                    </div>
+                    <div class="rating-display">
+                        <span class="stars">⭐⭐⭐⭐</span>
+                        <span class="rating">3.9</span>
+                        <span class="reviews">(17 <span data-translate="reviews">reviews</span>)</span>
+                    </div>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary" data-translate="btnViewMenu">View Menu</a>
+                    <a href="tel:0913654931" class="btn btn-secondary">
+                        <i class="fas fa-phone"></i>
+                        <span data-translate="btnCallNow">Call Now</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <a href="#about" class="scroll-down" aria-label="Scroll to about section">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="aboutTitle">About Our Restaurant</h2>
+                <p class="section-subtitle" data-translate="aboutSubtitle">Where fresh seafood meets Ethiopian hospitality</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-translate="aboutDesc1">At Bama Fish House No. 2, we pride ourselves on serving the freshest fish combos at fair prices. Our generous portions are perfect for sharing with family and friends, creating memorable moments over delicious food.</p>
+                    
+                    <div class="highlights">
+                        <div class="highlight">
+                            <div class="highlight-icon">🐟</div>
+                            <div class="highlight-content">
+                                <h3 data-translate="highlight1Title">Fresh Fish Combos</h3>
+                                <p data-translate="highlight1Desc">Daily fresh catch prepared with authentic spices and traditional recipes.</p>
+                            </div>
+                        </div>
+                        <div class="highlight">
+                            <div class="highlight-icon">💰</div>
+                            <div class="highlight-content">
+                                <h3 data-translate="highlight2Title">Fair Pricing</h3>
+                                <p data-translate="highlight2Desc">Quality seafood at reasonable prices that everyone can enjoy.</p>
+                            </div>
+                        </div>
+                        <div class="highlight">
+                            <div class="highlight-icon">👨‍👩‍👧‍👦</div>
+                            <div class="highlight-content">
+                                <h3 data-translate="highlight3Title">Perfect for Sharing</h3>
+                                <p data-translate="highlight3Desc">Generous portions designed for sharing with loved ones.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-info">
+                    <div class="info-card">
+                        <h3 data-translate="infoCardTitle">Visit Us</h3>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <p class="info-label" data-translate="addressLabel">Address</p>
+                                <p class="info-value">Haile Gebre Silase St, Addis Ababa, Ethiopia</p>
+                                <p class="info-small">Plus code: 2Q6M+GC Addis Ababa</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <p class="info-label" data-translate="phoneLabel">Phone</p>
+                                <a href="tel:0913654931" class="info-value">091 365 4931</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <p class="info-label" data-translate="hoursLabel">Opening Hours</p>
+                                <p class="info-value" data-translate="hoursValue">Open daily · Closes at 10:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="servicesTitle">Our Services</h2>
+                <p class="section-subtitle" data-translate="servicesSubtitle">Choose how you'd like to enjoy our fresh seafood</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🍽️</div>
+                    <h3 class="service-title" data-translate="service1Title">Dine-In</h3>
+                    <p class="service-desc" data-translate="service1Desc">Enjoy our fresh seafood in our comfortable, welcoming restaurant atmosphere.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🥡</div>
+                    <h3 class="service-title" data-translate="service2Title">Takeaway</h3>
+                    <p class="service-desc" data-translate="service2Desc">Order your favorite dishes to go and enjoy them in the comfort of your home.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🚚</div>
+                    <h3 class="service-title" data-translate="service3Title">No-Contact Delivery</h3>
+                    <p class="service-desc" data-translate="service3Desc">Safe, contactless delivery straight to your doorstep for maximum convenience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="menuTitle">Menu Highlights</h2>
+                <p class="section-subtitle" data-translate="menuSubtitle">Our most popular dishes</p>
+            </div>
+            
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-title" data-translate="menuItem1Title">Fish Combo</h3>
+                        <span class="popular-badge" data-translate="popularBadge">Popular</span>
+                    </div>
+                    <p class="menu-item-desc" data-translate="menuItem1Desc">A generous serving of fresh fish with traditional sides and sauces.</p>
+                    <div class="menu-item-price">250 <span data-translate="currency">ETB</span></div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-title" data-translate="menuItem2Title">Fish Soup</h3>
+                    </div>
+                    <p class="menu-item-desc" data-translate="menuItem2Desc">Hearty soup made with fresh fish, vegetables, and traditional spices.</p>
+                    <div class="menu-item-price">180 <span data-translate="currency">ETB</span></div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-title" data-translate="menuItem3Title">Grilled Fish</h3>
+                    </div>
+                    <p class="menu-item-desc" data-translate="menuItem3Desc">Fresh fish perfectly grilled with a blend of herbs and spices.</p>
+                    <div class="menu-item-price">220 <span data-translate="currency">ETB</span></div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-title" data-translate="menuItem4Title">Fried Fish</h3>
+                    </div>
+                    <p class="menu-item-desc" data-translate="menuItem4Desc">Crispy fried fish served with fresh salad and dipping sauces.</p>
+                    <div class="menu-item-price">200 <span data-translate="currency">ETB</span></div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-title" data-translate="menuItem5Title">Shared Combo</h3>
+                        <span class="popular-badge" data-translate="popularBadge">Popular</span>
+                    </div>
+                    <p class="menu-item-desc" data-translate="menuItem5Desc">Feeds 2-3 people. A variety of fish dishes with multiple sides.</p>
+                    <div class="menu-item-price">550 <span data-translate="currency">ETB</span></div>
+                </div>
+                
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h3 class="menu-item-title" data-translate="menuItem6Title">Seafood Platter</h3>
+                    </div>
+                    <p class="menu-item-desc" data-translate="menuItem6Desc">A selection of our freshest seafood items, perfect for sharing.</p>
+                    <div class="menu-item-price">420 <span data-translate="currency">ETB</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Times Section -->
+    <section class="section popular-times">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="popularTimesTitle">Popular Times</h2>
+                <p class="section-subtitle" data-translate="popularTimesSubtitle">Typically busiest on Saturdays</p>
+            </div>
+            
+            <div class="times-visualization">
+                <div class="time-label">6 AM</div>
+                <div class="bars-container">
+                    <div class="bar" style="height: 20%;" data-time="6-7"></div>
+                    <div class="bar" style="height: 25%;" data-time="7-8"></div>
+                    <div class="bar" style="height: 30%;" data-time="8-9"></div>
+                    <div class="bar" style="height: 35%;" data-time="9-10"></div>
+                    <div class="bar" style="height: 40%;" data-time="10-11"></div>
+                    <div class="bar" style="height: 45%;" data-time="11-12"></div>
+                    <div class="bar" style="height: 60%;" data-time="12-1"></div>
+                    <div class="bar" style="height: 80%;" data-time="1-2"></div>
+                    <div class="bar" style="height: 95%;" data-time="2-3"></div>
+                    <div class="bar" style="height: 100%;" data-time="3-4"></div>
+                    <div class="bar" style="height: 100%;" data-time="4-5"></div>
+                    <div class="bar" style="height: 90%;" data-time="5-6"></div>
+                    <div class="bar" style="height: 85%;" data-time="6-7"></div>
+                    <div class="bar" style="height: 80%;" data-time="7-8"></div>
+                    <div class="bar" style="height: 70%;" data-time="8-9"></div>
+                </div>
+                <div class="time-label">9 PM</div>
+            </div>
+            
+            <div class="times-legend">
+                <div class="legend-item">
+                    <div class="legend-color less-busy"></div>
+                    <span data-translate="lessBusy">Less busy</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color busy"></div>
+                    <span data-translate="busy">Busy</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color peak"></div>
+                    <span data-translate="peakHours">Peak hours</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section reviews">
+        <div class="container">
+            <div class="section-header">
+                <div class="rating-summary">
+                    <div class="rating-large">3.9</div>
+                    <div class="rating-details">
+                        <div class="stars-large">⭐⭐⭐⭐</div>
+                        <p class="total-reviews" data-translate="totalReviews">Based on 17 reviews</p>
+                    </div>
+                </div>
+                <h2 class="section-title" data-translate="reviewsTitle">Customer Reviews</h2>
+            </div>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer">Alex T.</div>
+                        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <h3 class="review-title" data-translate="review1Title">Great fish combo & fair price</h3>
+                    <p class="review-text" data-translate="review1Text">The fish combo is excellent value for money. Fresh ingredients and generous portions. Will definitely come back!</p>
+                    <div class="review-date">2 weeks ago</div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer">Selam W.</div>
+                        <div class="review-stars">⭐⭐⭐⭐</div>
+                    </div>
+                    <h3 class="review-title" data-translate="review2Title">Generous portions for sharing</h3>
+                    <p class="review-text" data-translate="review2Text">Came here with my family and the shared combo was perfect for all of us. Enough food with great taste.</p>
+                    <div class="review-date">1 month ago</div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer">Michael K.</div>
+                        <div class="review-stars">⭐⭐⭐</div>
+                    </div>
+                    <h3 class="review-title" data-translate="review3Title">Good food, atmosphere could improve</h3>
+                    <p class="review-text" data-translate="review3Text">The food was fresh and tasty, but the restaurant could use some updates. Still, I recommend for the food quality.</p>
+                    <div class="review-date">2 months ago</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map & Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="contactTitle">Find Us</h2>
+                <p class="section-subtitle" data-translate="contactSubtitle">Visit us or get in touch</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3 data-translate="contactInfoTitle">Contact Information</h3>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <p class="contact-label" data-translate="addressLabel">Address</p>
+                                <p>Haile Gebre Silase St</p>
+                                <p>Addis Ababa, Ethiopia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <p class="contact-label" data-translate="phoneLabel">Phone</p>
+                                <a href="tel:0913654931">091 365 4931</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <p class="contact-label" data-translate="hoursLabel">Opening Hours</p>
+                                <p data-translate="hoursValue">Open daily · Closes at 10:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-buttons">
+                            <a href="tel:0913654931" class="btn btn-contact">
+                                <i class="fas fa-phone"></i>
+                                <span data-translate="btnCallNow">Call Now</span>
+                            </a>
+                            <a href="https://maps.google.com/?q=Haile+Gebre+Silase+St,+Addis+Ababa,+Ethiopia" target="_blank" class="btn btn-contact btn-outline">
+                                <i class="fas fa-directions"></i>
+                                <span data-translate="btnGetDirections">Get Directions</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <div class="map-content">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <h3 data-translate="mapTitle">Google Maps</h3>
+                            <p data-translate="mapText">Interactive map showing our location</p>
+                            <a href="https://maps.google.com/?q=Haile+Gebre+Silase+St,+Addis+Ababa,+Ethiopia" target="_blank" class="btn btn-small" data-translate="btnViewMap">View on Google Maps</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🐟</span>
+                        <span class="logo-text">Bama Fish House <span class="logo-number">No. 2</span></span>
+                    </div>
+                    <p class="footer-tagline" data-translate="heroTagline">Fresh Fish. Fair Price. Shared Moments.</p>
+                    
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 data-translate="footerHoursTitle">Opening Hours</h4>
+                        <p data-translate="hoursValue">Open daily · Closes at 10:00 PM</p>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 data-translate="footerContactTitle">Contact</h4>
+                        <p>Haile Gebre Silase St</p>
+                        <p>Addis Ababa, Ethiopia</p>
+                        <p><a href="tel:0913654931">091 365 4931</a></p>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 data-translate="footerServicesTitle">Services</h4>
+                        <p data-translate="service1Title">Dine-In</p>
+                        <p data-translate="service2Title">Takeaway</p>
+                        <p data-translate="service3Title">No-Contact Delivery</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© 2025 Bama Fish House No. 2. <span data-translate="footerRights">All rights reserved.</span></p>
+                <p class="footer-note" data-translate="footerNote">Fresh seafood served with Ethiopian hospitality.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
